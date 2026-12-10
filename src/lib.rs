@@ -2,7 +2,7 @@ use problems::Problems;
 use proc_macro::TokenStream;
 use quote::ToTokens;
 use syn::punctuated::Punctuated;
-use syn::token::{Async, Comma};
+use syn::token::Comma;
 use syn::{
     AngleBracketedGenericArguments, FnArg, GenericArgument, ItemFn, Pat, PatIdent, PatReference,
     PatType, PathArguments, PathSegment, ReturnType, TraitBound, Type, TypeParamBound, Visibility,
